@@ -7,9 +7,22 @@
 
 Interactive browser dashboard for exploring how drone-like acoustic signatures can be recognized from microphone input, an uploaded audio file, or a synthesized drone sound.
 
-**Live:** https://sergiudanstan.github.io/drone-sound-recognition/
+**[Open the educational audio dashboard](https://sergiudanstan.github.io/drone-sound-recognition/)** · [Releases](https://github.com/sergiudanstan/drone-sound-recognition/releases)
 
-## Run
+> Exploratory audio-visualization demo, not a validated detection, surveillance or safety system. The displayed evidence strength is illustrative and does not establish a drone's identity, position or intent.
+
+## Project structure
+
+- `index.html`: interface and controls.
+- `styles.css`: dashboard presentation.
+- `app.js`: browser audio and canvas implementation.
+- `tests/smoke.mjs`: browser integration checks using simulated input.
+
+## Privacy and permissions
+
+The application code processes microphone input and chosen audio files in the browser, with no server-side audio processing or upload endpoint in this repository. Microphone access requires browser permission; use the Stop control to end a session. Choose files you are authorized to use, and do not record other people without permission. The hosted page itself is served by GitHub Pages.
+
+## Quick start
 
 ```bash
 python3 -m http.server 5174
